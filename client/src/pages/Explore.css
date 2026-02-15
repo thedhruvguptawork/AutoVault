@@ -1,0 +1,13 @@
+.explore {
+  padding: 120px 60px;
+  background: #0a0a0a;
+  min-height: 100vh;
+}
+
+.cars-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 60px;
+  justify-content: center;
+}

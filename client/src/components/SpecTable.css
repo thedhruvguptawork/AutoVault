@@ -1,0 +1,23 @@
+/* Spec table full width */
+.spec-table {
+  width: 100%;
+  margin-top: 30px;
+  border-collapse: collapse;
+}
+
+/* Table cell styling */
+.spec-table td {
+  padding: 15px;
+  border-bottom: 1px solid #222;
+}
+
+/* Left column label styling */
+.spec-table td:first-child {
+  color: #999;
+  font-weight: 500;
+}
+
+/* Right column value bold */
+.spec-table td:last-child {
+  font-weight: bold;
+}

@@ -1,0 +1,18 @@
+.garage {
+  padding: 120px 60px;
+  background: #0a0a0a;
+  min-height: 100vh;
+}
+
+.garage h1 {
+  text-align: center;
+  margin-bottom: 60px;
+  color: #ff1a1a;
+}
+
+.garage-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}

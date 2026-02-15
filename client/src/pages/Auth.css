@@ -1,0 +1,103 @@
+/* Full screen background */
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, #1a0000, #000);
+}
+
+/* Form box */
+.auth-form {
+  width: 400px;
+  background: rgba(20, 20, 20, 0.9);
+  padding: 50px 40px;
+  border-radius: 16px;
+  border: 1px solid #222;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 40px rgba(255, 0, 0, 0.15);
+
+  /* Entry animation */
+  animation: formEnter 0.8s ease forwards;
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+/* Form enter animation */
+@keyframes formEnter {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Heading */
+.auth-form h2 {
+  margin-bottom: 35px;
+  text-align: center;
+  font-size: 28px;
+  background: linear-gradient(90deg, #ff1a1a, #00d9ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Input fields */
+.auth-form input {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 20px;
+  background: #0f0f0f;
+  border: 1px solid #222;
+  border-radius: 8px;
+  color: white;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+/* Focus effect */
+.auth-form input:focus {
+  border: 1px solid #00d9ff;
+  box-shadow: 0 0 10px rgba(0, 217, 255, 0.4);
+}
+
+/* Submit button */
+.auth-form button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 30px;
+  border: none;
+  background: linear-gradient(90deg, #ff1a1a, #00d9ff);
+  background-size: 200% 200%;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+/* Hover effect */
+.auth-form button:hover {
+  background-position: right center;
+  transform: translateY(-2px);
+  box-shadow: 0 0 20px rgba(0, 217, 255, 0.5);
+}
+
+/* Error message */
+.auth-error {
+  background: rgba(255, 0, 0, 0.1);
+  color: #ff4d4d;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ff1a1a;
+  border-radius: 8px;
+  text-align: center;
+  animation: shake 0.3s ease;
+}
+
+/* Error shake */
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-6px); }
+  50% { transform: translateX(6px); }
+  75% { transform: translateX(-4px); }
+  100% { transform: translateX(0); }
+}
